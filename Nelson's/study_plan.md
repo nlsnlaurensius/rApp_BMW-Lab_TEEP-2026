@@ -28,15 +28,15 @@ Gain access to and deeply understand the three rApp/xApp repositories.
 ### Weekly Breakdown
 
 **Week 1 (Mar 13–20)**
-- [ ] Clone / duplicate all three repos to your own GitHub account
-- [ ] Read all README files for TA rApp, ES rApp, and HO-xApp
-- [ ] Understand the high-level purpose of each application
+- [x] Clone / duplicate all three repos to your own GitHub account
+- [x] Read all README files for TA rApp, ES rApp, and HO-xApp
+- [x] Understand the high-level purpose of each application
 
 **Week 2 (Mar 20–31)**
-- [ ] Study source code structure of each repo (folder by folder)
-- [ ] Understand the architecture: SMO → Non-RT RIC → Near-RT RIC → gNB
-- [ ] Understand how rApps are deployed (Docker + Helm)
-- [ ] Understand the three O-RAN interfaces: O1, A1, E2
+- [x] Study source code structure of each repo (folder by folder)
+- [x] Understand the architecture: SMO → Non-RT RIC → Near-RT RIC → gNB
+- [x] Understand how rApps are deployed (Docker + Helm)
+- [x] Understand the three O-RAN interfaces: O1, A1, E2
 
 ### Key Concepts to Learn
 - O-RAN architecture (SMO, Non-RT RIC, Near-RT RIC)
