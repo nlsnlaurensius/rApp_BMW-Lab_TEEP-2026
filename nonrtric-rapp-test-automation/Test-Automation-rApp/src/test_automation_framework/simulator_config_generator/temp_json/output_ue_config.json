@@ -1,0 +1,88 @@
+[
+    {
+        "global-id": "random_ue-1",
+        "Description": "random UE",
+        "device_model": "SISO-1-0-1-Maximum",
+        "serviceConfig": [
+            {
+                "qosId": 1,
+                "slice": "eMBB",
+                "targetTput": 0.001,
+                "gbrTput": 0,
+                "initial_call_state": "Active",
+                "Average time between calls": 0,
+                "Average call duration": 1,
+                "timer_randomness": "Fixed"
+            }
+        ],
+        "seed": "0x7e5",
+        "ueHeight": 1.5,
+        "distribution": [
+            {
+                "ues": 1,
+                "locations": "s1"
+            }
+        ],
+        "mobility": {
+            "type": "short range",
+            "speed": 0,
+            "roundtrip": "return"
+        }
+    },
+    {
+        "global-id": "waypoints_ue-2",
+        "Description": "waypoints UE",
+        "device_model": "SISO device",
+        "serviceConfig": [
+            {
+                "qosId": 1,
+                "slice": "eMBB",
+                "targetTput": 0.001,
+                "gbrTput": 0,
+                "initial_call_state": "Idle",
+                "Average time between calls": 30,
+                "Average call duration": 1000,
+                "timer_randomness": "Fixed"
+            }
+        ],
+        "seed": "0x7e5",
+        "ueHeight": 1.5,
+        "distribution": [
+            {
+                "ues": 5,
+                "locations": "s1"
+            }
+        ],
+        "mobility": {
+            "type": "waypoints",
+            "behavior": "Fly over buildings",
+            "target": [
+                {
+                    "waypoint_index": "Waypoint1",
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0,
+                    "timing": "time (seconds)",
+                    "amount": 30
+                },
+                {
+                    "waypoint_index": "Waypoint2",
+                    "X": 49,
+                    "Y": -44,
+                    "Z": 0,
+                    "timing": "time (seconds)",
+                    "amount": 10
+                },
+                {
+                    "waypoint_index": "Waypoint3",
+                    "X": 49,
+                    "Y": -44,
+                    "Z": 0,
+                    "timing": "time (seconds)",
+                    "amount": 10000
+                }
+            ],
+            "roundtrip": "return"
+        }
+    }
+]

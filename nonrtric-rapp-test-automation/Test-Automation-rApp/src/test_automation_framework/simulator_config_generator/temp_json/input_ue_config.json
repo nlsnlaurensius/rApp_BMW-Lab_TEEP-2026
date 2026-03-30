@@ -1,0 +1,48 @@
+{
+  "UE_Config": [
+    {
+      "numberOfUE": 1,
+      "location": "s1",
+      "slice": "eMBB",
+      "targetThroughput": 0.001,
+      "5QI": 1,
+      "mobilityModel": {
+        "type": "random",
+        "speed": 0
+      }
+    },
+    {
+      "numberOfUE": 5,
+      "location": "s1",
+      "slice": "eMBB",
+      "targetThroughput": 0.001,
+      "5QI": 1,
+      "mobilityModel": {
+        "type": "waypoints",
+        "waypoints": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "mode": "time",
+            "value": 30
+          },
+          {
+            "x": 600,
+            "y": -560,
+            "z": 0,
+            "mode": "time",
+            "value": 10
+          },
+          {
+            "x": 600,
+            "y": -560,
+            "z": 0,
+            "mode": "time",
+            "value": 10000
+          }
+        ]
+      }
+    }
+  ]
+}

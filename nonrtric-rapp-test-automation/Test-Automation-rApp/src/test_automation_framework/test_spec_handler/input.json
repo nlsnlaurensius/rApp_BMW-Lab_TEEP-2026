@@ -1,0 +1,6214 @@
+{
+  "gNB_Config": [
+    [
+      {
+        "gNB-DU-Function": [
+          {
+            "id": "1",
+            "attributes": {
+              "gNBDUId": 1,
+              "gNBId": 1193047,
+              "gNBDUName": "S1",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S1",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "2",
+            "attributes": {
+              "gNBDUId": 2,
+              "gNBId": 1193048,
+              "gNBDUName": "S2",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S2",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "3",
+            "attributes": {
+              "gNBDUId": 3,
+              "gNBId": 1193049,
+              "gNBDUName": "S3",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S3",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "4",
+            "attributes": {
+              "gNBDUId": 4,
+              "gNBId": 1193050,
+              "gNBDUName": "S4",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S4",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "5",
+            "attributes": {
+              "gNBDUId": 5,
+              "gNBId": 1193051,
+              "gNBDUName": "S5",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S5",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "6",
+            "attributes": {
+              "gNBDUId": 6,
+              "gNBId": 1193052,
+              "gNBDUName": "S6",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S6",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "7",
+            "attributes": {
+              "gNBDUId": 7,
+              "gNBId": 1193053,
+              "gNBDUName": "S7",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S7",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "8",
+            "attributes": {
+              "gNBDUId": 8,
+              "gNBId": 1193054,
+              "gNBDUName": "S8",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S8",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "9",
+            "attributes": {
+              "gNBDUId": 9,
+              "gNBId": 1193055,
+              "gNBDUName": "S9",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S9",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "10",
+            "attributes": {
+              "gNBDUId": 10,
+              "gNBId": 1193056,
+              "gNBDUName": "S10",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S10",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "11",
+            "attributes": {
+              "gNBDUId": 11,
+              "gNBId": 1193057,
+              "gNBDUName": "S11",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S11",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "12",
+            "attributes": {
+              "gNBDUId": 12,
+              "gNBId": 1193058,
+              "gNBDUName": "S12",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S12",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "13",
+            "attributes": {
+              "gNBDUId": 13,
+              "gNBId": 1193059,
+              "gNBDUName": "S13",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S13",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "14",
+            "attributes": {
+              "gNBDUId": 14,
+              "gNBId": 1193060,
+              "gNBDUName": "S14",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S14",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "15",
+            "attributes": {
+              "gNBDUId": 15,
+              "gNBId": 1193061,
+              "gNBDUName": "S15",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S15",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "16",
+            "attributes": {
+              "gNBDUId": 16,
+              "gNBId": 1193062,
+              "gNBDUName": "S16",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S16",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "17",
+            "attributes": {
+              "gNBDUId": 17,
+              "gNBId": 1193063,
+              "gNBDUName": "S17",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S17",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "18",
+            "attributes": {
+              "gNBDUId": 18,
+              "gNBId": 1193064,
+              "gNBDUName": "S18",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S18",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "19",
+            "attributes": {
+              "gNBDUId": 19,
+              "gNBId": 1193065,
+              "gNBDUName": "S19",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S19",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "20",
+            "attributes": {
+              "gNBDUId": 20,
+              "gNBId": 1193066,
+              "gNBDUName": "S20",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S20",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "21",
+            "attributes": {
+              "gNBDUId": 21,
+              "gNBId": 1193067,
+              "gNBDUName": "S21",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S21",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "22",
+            "attributes": {
+              "gNBDUId": 22,
+              "gNBId": 1193068,
+              "gNBDUName": "S22",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S22",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "23",
+            "attributes": {
+              "gNBDUId": 23,
+              "gNBId": 1193069,
+              "gNBDUName": "S23",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S23",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "24",
+            "attributes": {
+              "gNBDUId": 24,
+              "gNBId": 1193070,
+              "gNBDUName": "S24",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S24",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "25",
+            "attributes": {
+              "gNBDUId": 25,
+              "gNBId": 1193071,
+              "gNBDUName": "S25",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S25",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "26",
+            "attributes": {
+              "gNBDUId": 26,
+              "gNBId": 1193072,
+              "gNBDUName": "S26",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S26",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "27",
+            "attributes": {
+              "gNBDUId": 27,
+              "gNBId": 1193073,
+              "gNBDUName": "S27",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S27",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "28",
+            "attributes": {
+              "gNBDUId": 28,
+              "gNBId": 1193074,
+              "gNBDUName": "S28",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S28",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "29",
+            "attributes": {
+              "gNBDUId": 29,
+              "gNBId": 1193075,
+              "gNBDUName": "S29",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S29",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "30",
+            "attributes": {
+              "gNBDUId": 30,
+              "gNBId": 1193076,
+              "gNBDUName": "S30",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S30",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "31",
+            "attributes": {
+              "gNBDUId": 31,
+              "gNBId": 1193077,
+              "gNBDUName": "S31",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S31",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "32",
+            "attributes": {
+              "gNBDUId": 32,
+              "gNBId": 1193078,
+              "gNBDUName": "S32",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S32",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "33",
+            "attributes": {
+              "gNBDUId": 33,
+              "gNBId": 1193079,
+              "gNBDUName": "S33",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S33",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "34",
+            "attributes": {
+              "gNBDUId": 34,
+              "gNBId": 1193080,
+              "gNBDUName": "S34",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S34",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "35",
+            "attributes": {
+              "gNBDUId": 35,
+              "gNBId": 1193081,
+              "gNBDUName": "S35",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S35",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "36",
+            "attributes": {
+              "gNBDUId": 36,
+              "gNBId": 1193082,
+              "gNBDUName": "S36",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S36",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "37",
+            "attributes": {
+              "gNBDUId": 37,
+              "gNBId": 1193083,
+              "gNBDUName": "S37",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S37",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "38",
+            "attributes": {
+              "gNBDUId": 38,
+              "gNBId": 1193084,
+              "gNBDUName": "S38",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S38",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "39",
+            "attributes": {
+              "gNBDUId": 39,
+              "gNBId": 1193085,
+              "gNBDUName": "S39",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S39",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "40",
+            "attributes": {
+              "gNBDUId": 40,
+              "gNBId": 1193086,
+              "gNBDUName": "S40",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S40",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "41",
+            "attributes": {
+              "gNBDUId": 41,
+              "gNBId": 1193087,
+              "gNBDUName": "S41",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S41",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "42",
+            "attributes": {
+              "gNBDUId": 42,
+              "gNBId": 1193088,
+              "gNBDUName": "S42",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S42",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "43",
+            "attributes": {
+              "gNBDUId": 43,
+              "gNBId": 1193089,
+              "gNBDUName": "S43",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S43",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "44",
+            "attributes": {
+              "gNBDUId": 44,
+              "gNBId": 1193090,
+              "gNBDUName": "S44",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S44",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "45",
+            "attributes": {
+              "gNBDUId": 45,
+              "gNBId": 1193091,
+              "gNBDUName": "S45",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S45",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "46",
+            "attributes": {
+              "gNBDUId": 46,
+              "gNBId": 1193092,
+              "gNBDUName": "S46",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S46",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "47",
+            "attributes": {
+              "gNBDUId": 47,
+              "gNBId": 1193093,
+              "gNBDUName": "S47",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S47",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "48",
+            "attributes": {
+              "gNBDUId": 48,
+              "gNBId": 1193094,
+              "gNBDUName": "S48",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S48",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "49",
+            "attributes": {
+              "gNBDUId": 49,
+              "gNBId": 1193095,
+              "gNBDUName": "S49",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S49",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "50",
+            "attributes": {
+              "gNBDUId": 50,
+              "gNBId": 1193096,
+              "gNBDUName": "S50",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S50",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "51",
+            "attributes": {
+              "gNBDUId": 51,
+              "gNBId": 1193097,
+              "gNBDUName": "S51",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S51",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "52",
+            "attributes": {
+              "gNBDUId": 52,
+              "gNBId": 1193098,
+              "gNBDUName": "S52",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S52",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "53",
+            "attributes": {
+              "gNBDUId": 53,
+              "gNBId": 1193099,
+              "gNBDUName": "S53",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S53",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "54",
+            "attributes": {
+              "gNBDUId": 54,
+              "gNBId": 1193100,
+              "gNBDUName": "S54",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S54",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "55",
+            "attributes": {
+              "gNBDUId": 55,
+              "gNBId": 1193101,
+              "gNBDUName": "S55",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S55",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "56",
+            "attributes": {
+              "gNBDUId": 56,
+              "gNBId": 1193102,
+              "gNBDUName": "S56",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S56",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "57",
+            "attributes": {
+              "gNBDUId": 57,
+              "gNBId": 1193103,
+              "gNBDUName": "S57",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S57",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "58",
+            "attributes": {
+              "gNBDUId": 58,
+              "gNBId": 1193104,
+              "gNBDUName": "S58",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S58",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "59",
+            "attributes": {
+              "gNBDUId": 59,
+              "gNBId": 1193105,
+              "gNBDUName": "S59",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S59",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "60",
+            "attributes": {
+              "gNBDUId": 60,
+              "gNBId": 1193106,
+              "gNBDUName": "S60",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S60",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "61",
+            "attributes": {
+              "gNBDUId": 61,
+              "gNBId": 1193107,
+              "gNBDUName": "S61",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S61",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "62",
+            "attributes": {
+              "gNBDUId": 62,
+              "gNBId": 1193108,
+              "gNBDUName": "S62",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S62",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "63",
+            "attributes": {
+              "gNBDUId": 63,
+              "gNBId": 1193109,
+              "gNBDUName": "S63",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S63",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "64",
+            "attributes": {
+              "gNBDUId": 64,
+              "gNBId": 1193110,
+              "gNBDUName": "S64",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S64",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "65",
+            "attributes": {
+              "gNBDUId": 65,
+              "gNBId": 1193111,
+              "gNBDUName": "S65",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S65",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "66",
+            "attributes": {
+              "gNBDUId": 66,
+              "gNBId": 1193112,
+              "gNBDUName": "S66",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S66",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "67",
+            "attributes": {
+              "gNBDUId": 67,
+              "gNBId": 1193113,
+              "gNBDUName": "S67",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S67",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "68",
+            "attributes": {
+              "gNBDUId": 68,
+              "gNBId": 1193114,
+              "gNBDUName": "S68",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S68",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "69",
+            "attributes": {
+              "gNBDUId": 69,
+              "gNBId": 1193115,
+              "gNBDUName": "S69",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S69",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "70",
+            "attributes": {
+              "gNBDUId": 70,
+              "gNBId": 1193116,
+              "gNBDUName": "S70",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S70",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "71",
+            "attributes": {
+              "gNBDUId": 71,
+              "gNBId": 1193117,
+              "gNBDUName": "S71",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S71",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "72",
+            "attributes": {
+              "gNBDUId": 72,
+              "gNBId": 1193118,
+              "gNBDUName": "S72",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S72",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "73",
+            "attributes": {
+              "gNBDUId": 73,
+              "gNBId": 1193119,
+              "gNBDUName": "S73",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S73",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "74",
+            "attributes": {
+              "gNBDUId": 74,
+              "gNBId": 1193120,
+              "gNBDUName": "S74",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S74",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "75",
+            "attributes": {
+              "gNBDUId": 75,
+              "gNBId": 1193121,
+              "gNBDUName": "S75",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S75",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "76",
+            "attributes": {
+              "gNBDUId": 76,
+              "gNBId": 1193122,
+              "gNBDUName": "S76",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S76",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "77",
+            "attributes": {
+              "gNBDUId": 77,
+              "gNBId": 1193123,
+              "gNBDUName": "S77",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S77",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "78",
+            "attributes": {
+              "gNBDUId": 78,
+              "gNBId": 1193124,
+              "gNBDUName": "S78",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S78",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "79",
+            "attributes": {
+              "gNBDUId": 79,
+              "gNBId": 1193125,
+              "gNBDUName": "S79",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S79",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "80",
+            "attributes": {
+              "gNBDUId": 80,
+              "gNBId": 1193126,
+              "gNBDUName": "S80",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S80",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "81",
+            "attributes": {
+              "gNBDUId": 81,
+              "gNBId": 1193127,
+              "gNBDUName": "S81",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S81",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "82",
+            "attributes": {
+              "gNBDUId": 82,
+              "gNBId": 1193128,
+              "gNBDUName": "S82",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S82",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "83",
+            "attributes": {
+              "gNBDUId": 83,
+              "gNBId": 1193129,
+              "gNBDUName": "S83",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S83",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "84",
+            "attributes": {
+              "gNBDUId": 84,
+              "gNBId": 1193130,
+              "gNBDUName": "S84",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S84",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "85",
+            "attributes": {
+              "gNBDUId": 85,
+              "gNBId": 1193131,
+              "gNBDUName": "S85",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S85",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "86",
+            "attributes": {
+              "gNBDUId": 86,
+              "gNBId": 1193132,
+              "gNBDUName": "S86",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S86",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "87",
+            "attributes": {
+              "gNBDUId": 87,
+              "gNBId": 1193133,
+              "gNBDUName": "S87",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S87",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "88",
+            "attributes": {
+              "gNBDUId": 88,
+              "gNBId": 1193134,
+              "gNBDUName": "S88",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S88",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "89",
+            "attributes": {
+              "gNBDUId": 89,
+              "gNBId": 1193135,
+              "gNBDUName": "S89",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S89",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "90",
+            "attributes": {
+              "gNBDUId": 90,
+              "gNBId": 1193136,
+              "gNBDUName": "S90",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S90",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "91",
+            "attributes": {
+              "gNBDUId": 91,
+              "gNBId": 1193137,
+              "gNBDUName": "S91",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S91",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "92",
+            "attributes": {
+              "gNBDUId": 92,
+              "gNBId": 1193138,
+              "gNBDUName": "S92",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S92",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "93",
+            "attributes": {
+              "gNBDUId": 93,
+              "gNBId": 1193139,
+              "gNBDUName": "S93",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S93",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "94",
+            "attributes": {
+              "gNBDUId": 94,
+              "gNBId": 1193140,
+              "gNBDUName": "S94",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S94",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "95",
+            "attributes": {
+              "gNBDUId": 95,
+              "gNBId": 1193141,
+              "gNBDUName": "S95",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S95",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "96",
+            "attributes": {
+              "gNBDUId": 96,
+              "gNBId": 1193142,
+              "gNBDUName": "S96",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S96",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "97",
+            "attributes": {
+              "gNBDUId": 97,
+              "gNBId": 1193143,
+              "gNBDUName": "S97",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S97",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "98",
+            "attributes": {
+              "gNBDUId": 98,
+              "gNBId": 1193144,
+              "gNBDUName": "S98",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S98",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "99",
+            "attributes": {
+              "gNBDUId": 99,
+              "gNBId": 1193145,
+              "gNBDUName": "S99",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S99",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "100",
+            "attributes": {
+              "gNBDUId": 100,
+              "gNBId": 1193146,
+              "gNBDUName": "S100",
+              "gNBIdLength": 24,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S100",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "30.0"
+                }
+              ]
+            }
+          }
+        ],
+        "NR-Cell-DU": [
+          {
+            "id": "1",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 1,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S1",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "2",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 2,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S2",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "3",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 3,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S3",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "4",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 4,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S4",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "5",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 5,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S5",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "6",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 6,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S6",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "7",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 7,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S7",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "8",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 8,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S8",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "9",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 9,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S9",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "20.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "10",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 10,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S10",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "11",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 11,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S11",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "12",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 12,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S12",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "13",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 13,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S13",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "14",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 14,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S14",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "15",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 15,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S15",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "16",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 16,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S16",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "17",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 17,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S17",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "18",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 18,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S18",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "19",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 19,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S19",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "21.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "20",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 20,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S20",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "21",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 21,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S21",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "22",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 22,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S22",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "23",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 23,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S23",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "24",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 24,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S24",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "25",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 25,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S25",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "26",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 26,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S26",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "27",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 27,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S27",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "28",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 28,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S28",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "29",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 29,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S29",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "22.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "30",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 30,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S30",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "31",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 31,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S31",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "32",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 32,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S32",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "33",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 33,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S33",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "34",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 34,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S34",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "35",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 35,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S35",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "36",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 36,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S36",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "37",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 37,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S37",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "38",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 38,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S38",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "39",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 39,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S39",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "23.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "40",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 40,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S40",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "41",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 41,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S41",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "42",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 42,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S42",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "43",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 43,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S43",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "44",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 44,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S44",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "45",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 45,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S45",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "46",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 46,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S46",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "47",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 47,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S47",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "48",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 48,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S48",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "49",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 49,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S49",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "24.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "50",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 50,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S50",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "51",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 51,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S51",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "52",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 52,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S52",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "53",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 53,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S53",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "54",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 54,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S54",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "55",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 55,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S55",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "56",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 56,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S56",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "57",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 57,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S57",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "58",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 58,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S58",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "59",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 59,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S59",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "25.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "60",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 60,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S60",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "61",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 61,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S61",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "62",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 62,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S62",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "63",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 63,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S63",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "64",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 64,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S64",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "65",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 65,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S65",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "66",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 66,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S66",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "67",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 67,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S67",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "68",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 68,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S68",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "69",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 69,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S69",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "26.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "70",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 70,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S70",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "71",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 71,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S71",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "72",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 72,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S72",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "73",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 73,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S73",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "74",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 74,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S74",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "75",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 75,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S75",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "76",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 76,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S76",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "77",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 77,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S77",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "78",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 78,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S78",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "79",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 79,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S79",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "27.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "80",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 80,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S80",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "81",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 81,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S81",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "82",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 82,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S82",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "83",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 83,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S83",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "84",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 84,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S84",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "85",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 85,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S85",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "86",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 86,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S86",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "87",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 87,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S87",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "88",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 88,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S88",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "89",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 89,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S89",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "28.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "90",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 90,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S90",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.0"
+                }
+              ]
+            }
+          },
+          {
+            "id": "91",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 91,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S91",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.1"
+                }
+              ]
+            }
+          },
+          {
+            "id": "92",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 92,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S92",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.2"
+                }
+              ]
+            }
+          },
+          {
+            "id": "93",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 93,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S93",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.3"
+                }
+              ]
+            }
+          },
+          {
+            "id": "94",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 94,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S94",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.4"
+                }
+              ]
+            }
+          },
+          {
+            "id": "95",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 95,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S95",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.5"
+                }
+              ]
+            }
+          },
+          {
+            "id": "96",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 96,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S96",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.6"
+                }
+              ]
+            }
+          },
+          {
+            "id": "97",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 97,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S97",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.7"
+                }
+              ]
+            }
+          },
+          {
+            "id": "98",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 98,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S98",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.8"
+                }
+              ]
+            }
+          },
+          {
+            "id": "99",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 99,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S99",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "29.9"
+                }
+              ]
+            }
+          },
+          {
+            "id": "100",
+            "attributes": {
+              "priorityLabel": 326812556,
+              "cellLocalId": 100,
+              "administrativeState": "UNLOCKED",
+              "pLMNInfoList": [
+                {
+                  "mcc": "001",
+                  "mnc": "01",
+                  "sd": "FFFFFF",
+                  "sst": "128"
+                }
+              ],
+              "nRPCI": 4,
+              "nRTAC": 5179162,
+              "arfcnDL": 713333,
+              "arfcnUL": 713333,
+              "arfcnSUL": 466534982,
+              "bSChannelBwDL": 5,
+              "ssbFrequency": 4700,
+              "ssbPeriodicity": 80,
+              "ssbSubCarrierSpacing": 120,
+              "ssbOffset": 31,
+              "ssbDuration": 1,
+              "bSChannelBwUL": 5,
+              "bSChannelBwSUL": 15,
+              "peeParametersList": [
+                {
+                  "idx": "0",
+                  "siteIdentification": "S100",
+                  "siteLatitude": "0.0",
+                  "siteLongitude": "0.0",
+                  "siteAltitude": "30.0"
+                }
+              ]
+            }
+          }
+        ],
+        "NR-Sector-Carrier": [
+          {
+            "id": "1",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "2",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "3",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "4",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "5",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "6",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "7",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "8",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "9",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "10",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "11",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "12",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "13",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "14",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "15",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "16",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "17",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "18",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "19",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "20",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "21",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "22",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "23",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "24",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "25",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "26",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "27",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "28",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "29",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "30",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "31",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "32",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "33",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "34",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "35",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "36",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "37",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "38",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "39",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "40",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "41",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "42",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "43",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "44",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "45",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "46",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "47",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "48",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "49",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "50",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "51",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "52",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "53",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "54",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "55",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "56",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "57",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "58",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "59",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "60",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "61",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "62",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "63",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "64",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "65",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "66",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "67",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "68",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "69",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "70",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "71",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "72",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "73",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "74",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "75",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "76",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "77",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "78",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "79",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "80",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "81",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "82",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "83",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "84",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "85",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "86",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "87",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "88",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "89",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "90",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "91",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "92",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "93",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "94",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "95",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "96",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "97",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "98",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "99",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          },
+          {
+            "id": "100",
+            "attributes": {
+              "configuredMaxTxPower": 30
+            }
+          }
+        ]
+      }
+    ]
+  ]
+}

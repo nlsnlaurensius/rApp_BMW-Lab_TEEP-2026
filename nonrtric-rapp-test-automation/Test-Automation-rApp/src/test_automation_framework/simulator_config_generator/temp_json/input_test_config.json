@@ -1,0 +1,11 @@
+{
+  "Test_Config": [
+    {
+      "interfaceUnderTest": [
+        "smo.o1",
+        "near-rt-ric.e2",
+        "near-rt-ric.a1"
+      ]
+    }
+  ]
+}

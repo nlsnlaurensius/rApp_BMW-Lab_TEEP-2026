@@ -1,0 +1,6 @@
+{
+  "default": true,
+
+  // Keep docs readable without fighting line-length warnings.
+  "MD013": false
+}

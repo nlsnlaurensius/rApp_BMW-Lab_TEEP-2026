@@ -1,0 +1,153 @@
+{
+  "entities": [
+    {
+      "o-ran-smo-teiv-oam:ManagedElement": [
+        {
+          "id": "ManagedElement=ns3-wifi-dt,ntust-wifi-dt-ap",
+          "attributes": {
+            "priorityLabel": 1,
+            "status": "Assigned"
+          }
+        }
+      ],
+      "o-ran-smo-teiv-ran:ODUFunction": [
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3",
+          "attributes": {
+            "priorityLabel": 1,
+            "gNBDUId": 0,
+            "gNBId": 0,
+            "gNBDUName": "BMW_1F_AP01",
+            "gNBIdLength": 32,
+            "peeParametersList": [
+              {
+                "idx": "0",
+                "siteIdentification": "S1",
+                "siteLatitude": "0.0",
+                "siteLongitude": "0.0",
+                "siteAltitude": "3.0"
+              }
+            ],
+            "status": "Assigned"
+          }
+        },
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3",
+          "attributes": {
+            "priorityLabel": 1,
+            "gNBDUId": 1,
+            "gNBId": 0,
+            "gNBDUName": "BMW_1F_AP02",
+            "gNBIdLength": 32,
+            "peeParametersList": [
+              {
+                "idx": "1",
+                "siteIdentification": "S2",
+                "siteLatitude": "10.0",
+                "siteLongitude": "0.0",
+                "siteAltitude": "3.0"
+              }
+            ],
+            "status": "Assigned"
+          }
+        }
+      ],
+      "o-ran-smo-teiv-ran:NRCellDU": [
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3,2.4G",
+          "attributes": {
+            "priorityLabel": 1,
+            "arfcnDL": 1,
+            "status": "Assigned"
+          }
+        },
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3,5G",
+          "attributes": {
+            "priorityLabel": 1,
+            "arfcnDL": 36,
+            "status": "Assigned"
+          }
+        },
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3,2.4G",
+          "attributes": {
+            "priorityLabel": 1,
+            "arfcnDL": 6,
+            "status": "Assigned"
+          }
+        },
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3,5G",
+          "attributes": {
+            "priorityLabel": 1,
+            "arfcnDL": 40,
+            "status": "Assigned"
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "o-ran-smo-teiv-rel-oam-ran:MANAGEDELEMENT_MANAGES_ODUFUNCTION": [
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3",
+          "aSide": "ManagedElement=ns3-wifi-dt,ntust-wifi-dt-ap",
+          "bSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3",
+          "sourceIds": [
+            "ManagedElement=ns3-wifi-dt,ntust-wifi-dt-ap",
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3"
+          ]
+        },
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3",
+          "aSide": "ManagedElement=ns3-wifi-dt,ntust-wifi-dt-ap",
+          "bSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3",
+          "sourceIds": [
+            "ManagedElement=ns3-wifi-dt,ntust-wifi-dt-ap",
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3"
+          ]
+        }
+      ],
+      "o-ran-smo-teiv-ran:ODUFUNCTION_PROVIDES_NRCELLDU": [
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3,2.4G",
+          "aSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3",
+          "bSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3,2.4G",
+          "sourceIds": [
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3",
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3,2.4G"
+          ]
+        },
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3,5G",
+          "aSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3",
+          "bSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3,5G",
+          "sourceIds": [
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3",
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-1,802.11ax,band=3,5G"
+          ]
+        },
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3,2.4G",
+          "aSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3",
+          "bSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3,2.4G",
+          "sourceIds": [
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3",
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3,2.4G"
+          ]
+        },
+        {
+          "id": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3,5G",
+          "aSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3",
+          "bSide": "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3,5G",
+          "sourceIds": [
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3",
+            "ManagedElement=ns3-wifi-dt,bmwlab-peap,AP-2,802.11ax,band=3,5G"
+          ]
+        }
+      ]
+    }
+  ]
+}

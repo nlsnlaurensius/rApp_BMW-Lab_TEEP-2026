@@ -1,0 +1,52 @@
+{
+    "test_type": "test_case",
+    "gnb_config": {
+        "ru_id": "JURA-RU_00:e0:0c:00:ae:06",
+        "vlan-id": 3,
+        "dpdk_devices_interface": "ens1f0",
+        "o-du-mac-address": "00:11:22:33:44:66",
+        "l2-mtu": 9000,
+        "Antenna": "2x2",
+        "maxMIMO_layers": 1,
+        "iq-bitwidth": 9,
+        "compression-type": "STATIC",
+        "compression-method": "BLOCK_FLOATING_POINT",
+        "arfcn": 646724,
+        "bSChannelBw": 100,
+        "subCarrierSpacing": 30,
+        "amf_ip_address": "192.168.8.21",
+        "GNB_IPV4_ADDRESS_FOR_NG_AMF": "192.168.8.82",
+        "mcc": "001",
+        "mnc": "01"
+    },
+    "test_config": {
+        "ENABLE_DL": true,
+        "ENABLE_UL": true,
+        "TEST_DURATION": 300,
+        "DL_START": 800,
+        "UL_START": 100,
+        "TEST_SERVER_IP": "10.45.0.1",
+        "ADB_DEVICE": "0123456789ABCDEF",
+        "PTP4L_SERVICE": "ptp4l",
+        "PHC2SYS_SERVICE": "phc2sys",
+        "GNB_BASE_PATH": "~/oai_mp_e/openairinterface5g",
+        "O1_BASE_PATH": "~/o1-adapter",
+        "CN_BASE_PATH": "/home/free5gc/free5gc",
+        "CN_RUN_COMMAND": "./run.sh",
+        "CN_STOP_COMMAND": "./force_kill.sh"
+    },
+    "host_info": {
+        "CN_SERVER_USER": "free5gc",
+        "CN_SERVER_HOST": "192.168.8.21",
+        "CN_SERVER_PASSWORD": "bmwlab",
+        "GNB_SERVER_USER": "oai72_su",
+        "GNB_SERVER_HOST": "192.168.8.82",
+        "GNB_SERVER_PASSWORD": "bmwlab",
+        "FHG_SERVER_USER": "ocnos",
+        "FHG_SERVER_HOST": "192.168.8.25",
+        "FHG_SERVER_PASSWORD": "ocnos",
+        "CONTROL_PC_USER": "sshuser",
+        "CONTROL_PC_HOST": "192.168.8.118",
+        "CONTROL_PC_PASSWORD": "bmwlab"
+    }
+}

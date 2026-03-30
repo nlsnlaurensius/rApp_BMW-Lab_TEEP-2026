@@ -1,0 +1,18 @@
+{
+  "name": "espolicy",
+  "description": "esa parameters",
+  "policy_type_id": 20077,
+  "create_schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "ES Policy",
+    "description": "ES policy type",
+    "type": "object",
+    "properties": {
+      "UEID": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}
+

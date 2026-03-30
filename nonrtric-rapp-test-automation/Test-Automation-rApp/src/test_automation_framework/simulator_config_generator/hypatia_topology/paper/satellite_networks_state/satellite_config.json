@@ -1,0 +1,27 @@
+{   
+    "test_type": "ntn",
+    "simulation": {
+        "duration_s": 1,
+        "time_step_ms": 500,
+        "isl_selection": "isls_plus_grid",
+        "gs_selection": "ground_stations_top_100",
+        "dynamic_state_algorithm": "algorithm_free_one_only_over_isls",
+        "num_threads": 3
+    },
+    "constellation": {
+        "base_name": "starlink_550",
+        "nice_name": "Starlink-550",
+        "eccentricity": 0.0000001,
+        "arg_of_perigee_degree": 0.0,
+        "phase_diff": true,
+        "mean_motion_rev_per_day": 15.19,
+        "altitude_m": 550000,
+        "num_orbs": 72,
+        "num_sats_per_orb": 22,
+        "inclination_degree": 53,
+        "satellite_cone_radius_m": 940700,
+        "earth_radius_m": 6378135.0,
+        "min_isl_altitude_m": 80000
+    }
+}
+

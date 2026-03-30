@@ -1,0 +1,146 @@
+\subsection{Test Specification (Input)} \label{sec:test_specification}
+
+The Test Specification serves as the fundamental input for the automated testing framework. It is composed of four main components:
+
+\begin{itemize}
+    \item \textbf{Simulator Configuration}
+    \item \textbf{gNB Configuration}
+    \item \textbf{Pass Criteria}
+    \item \textbf{Test Config}
+\end{itemize}
+\cite{o-ran_tifg_e2e_test_2025}
+\cite{o-ran_tifg_cert_badge_test_report_2025}
+
+\subsubsection{3.1.1.1 Simulator Configuration}
+\label{sec:simulator_config}
+
+Simulator Configuration defines virtual cells and User Equipments (UEs), simulating UE–cell interactions to create customizable test scenarios within the simulator environment.
+
+
+
+\begin{table}[htbp]
+\centering
+\caption{Cell Parameters}\cite{o-ran_tifg_e2e_test_2025}
+\begin{tabular}{ll}
+\hline
+\textbf{Parameter Name} & \textbf{Description} \\
+\hline
+deploymentScale               & Type of deployment scale \\
+band5G                        & Supported 5G band \\
+tddDlUlRatio                  & Downlink/Uplink ratio for TDD \\
+totalTransmitPowerIntoAntenna & Total transmit power into the antenna \\
+numberOfCells                 & Number of cells deployed \\
+azimuth                       & Azimuth angle of the antenna \\
+tilt                          & Tilt angle of the antenna \\
+height                        & Antenna height \\
+latitude                      & Latitude of a specific geo-location \\
+longitude                     & Longitude of a specific geo-location \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\begin{table}[H]
+\centering
+\caption{UE Parameters}\cite{o-ran_tifg_e2e_test_2025}
+\begin{tabular}{ll}
+\hline
+\textbf{Parameter Name} & \textbf{Description} \\
+\hline
+UECount      & Number of User Equipment (UE) deployed \\
+UELocation        & Location of the UE \\
+UEThroughput& Target throughput for the UE \\
+slice           & Network slice type \\
+QoSIdentifier           & Quality of Service (QoS) identifier \\
+mobilityModel   & Mobility model of the UE (e.g., Stationary) \\
+mobilitySpeed   & Mobility speed of the UE (0 for stationary) \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{3.1.1.2 gNB Configuration}\cite{o-ran_tifg_e2e_test_2025}
+\label{sec:gnb_config}
+
+The gNB Configuration specifies 3GPP-compliant parameters for each gNB instance used in the simulation.
+
+
+
+\begin{table}[H]
+\centering
+\caption{gNB Parameters}
+\begin{tabular}{ll}
+\hline
+\textbf{Parameter Name} & \textbf{Description} \\
+\hline
+id                      & Cell ID \\
+site                    & Site name \\
+latitude                & Site latitude \\
+longitude               & Site longitude \\
+altitude                & Site altitude in meters \\
+gNBId                   & Global gNB identifier \\
+gNBIdLength             & Bit length of the gNB ID \\
+gNBDUId                 & DU (Distributed Unit) identifier \\
+gNBDUName               & DU name \\
+cellLocalId             & Local cell ID within gNB \\
+administrativeState     & Administrative state \\
+priorityLabel           & Cell priority label \\
+nRPCI                   & NR Physical Cell ID \\
+nRTAC                   & NR Tracking Area Code \\
+arfcnDL                 & Downlink ARFCN \\
+arfcnUL                 & Uplink ARFCN \\
+arfcnSUL                & Supplementary uplink ARFCN \\
+bSChannelBwDL           & Downlink channel bandwidth (MHz) \\
+bSChannelBwUL           & Uplink channel bandwidth (MHz) \\
+bSChannelBwSUL          & Supplementary uplink channel bandwidth (MHz) \\
+ssbFrequency            & Synchronization Signal Block frequency (kHz) \\
+ssbPeriodicity          & SSB transmission periodicity (ms) \\
+ssbSubCarrierSpacing    & Subcarrier spacing of SSB (kHz) \\
+ssbOffset               & SSB offset \\
+ssbDuration             & SSB transmission duration (ms) \\
+mcc                     & Mobile Country Code \\
+mnc                     & Mobile Network Code \\
+configuredMaxTxPower    & Configured maximum transmission power (dBm) \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{3.1.1.3 Pass Criteria} \label{sec:pass_criteria}
+
+Pass Criteria defines the conditions used to determine whether a RIC application meets the expected performance requirements. Rather than prescribing fixed thresholds, the framework allows users to define custom criteria depending on their evaluation objectives.
+
+\begin{table}[H]
+\centering
+\caption{Pass Criteria Structure}\cite{o-ran_tifg_e2e_test_2025}
+\begin{tabular}{ll}
+\hline
+\textbf{Field Name} & \textbf{Description} \\
+\hline
+Target Name      & The KPI or performance metric to be evaluated \\
+Target Condition & The logical comparison condition (e.g., IS\_LESS\_THAN\_OR\_EQUAL\_TO) \\
+Target Value     & The threshold value used for comparison \\
+Unit             & Unit of the target value (e.g., \%, Gbps, W) \\
+Target Scope     & The scope of application (e.g., specific cell group or entire network) \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{3.1.1.4 Test Config}
+\label{sec:test_config}
+
+Test Config specifies the test environment settings related to the RIC applications under evaluation. It mainly includes:
+
+\begin{table}[H]
+\centering
+\caption{Test Config Structure}
+\label{tab:test_config_parameters}
+\begin{tabular}{ll}
+\hline
+\textbf{Field Name} & \textbf{Description} \\
+\hline
+rApp Images      & The container images of the rApps to be deployed during testing. \\
+xApp Images      & The container images of the xApps to be deployed during testing. \\
+Target Interface & The specific interface (e.g., A1, E2, or O1) targeted for testing. \\
+Simulation Time & Total simulation duration. \\
+\hline
+\end{tabular}
+\end{table}

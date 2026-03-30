@@ -1,0 +1,37 @@
+{
+  "Pass_Criteria": [
+    {
+      "expectationTargets": {
+        "targetName": "PEE.AvgPower",
+        "targetCondition": "IS_LESS_THAN_OR_EQUAL_TO",
+        "targetValueRange": [
+          80
+        ],
+        "targetUnit": "%",
+        "targetScope": "SpecificCellGroup"
+      }
+    },
+    {
+      "expectationTargets": {
+        "targetName": "DRB.UEThpDl",
+        "targetCondition": "IS_LESS_THAN_OR_EQUAL_TO",
+        "targetValueRange": [
+          80
+        ],
+        "targetUnit": "%",
+        "targetScope": "SpecificCellGroup"
+      }
+    },
+    {
+      "expectationTargets": {
+        "targetName": "RRC.ConnMean",
+        "targetCondition": "IS_LESS_THAN_OR_EQUAL_TO",
+        "targetValueRange": [
+          80
+        ],
+        "targetUnit": "%",
+        "targetScope": "SpecificCellGroup"
+      }
+    }
+  ]
+}

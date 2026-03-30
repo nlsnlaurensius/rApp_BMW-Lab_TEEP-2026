@@ -1,0 +1,21 @@
+{
+    "testResults": [
+        {
+            "performance_metrics": [],
+            "interface_under_test": [
+                {
+                    "name": "A1",
+                    "result": "FAIL"
+                },
+                {
+                    "name": "E2",
+                    "result": "PASS"
+                },
+                {
+                    "name": "O1",
+                    "result": "FAIL"
+                }
+            ]
+        }
+    ]
+}

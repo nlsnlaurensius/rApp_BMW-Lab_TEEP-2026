@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "nonrtric-rapp-test-automation.fullname" . }}
+  labels:
+    {{- include "nonrtric-rapp-test-automation.labels" . | nindent 4 }}
+spec:
+  type: {{ .Values.service.type }}
+  ports:
+    - port: {{ .Values.service.port }}
+      targetPort: {{ .Values.service.targetPort }}
+      protocol: TCP
+      name: http
+      nodePort: {{ .Values.service.nodePort }}
+  selector:
+    {{- include "nonrtric-rapp-test-automation.selectorLabels" . | nindent 4 }}
